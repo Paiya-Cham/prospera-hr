@@ -49,9 +49,6 @@ export function PackagesSection() {
                     {tier.level}
                   </span>
                   <h3 className="text-balance text-xl font-semibold leading-snug">{tier.name}</h3>
-                  <p className={cn('text-sm', featured ? 'text-on-dark-muted' : 'text-muted-foreground')}>
-                    {tier.nameAlt}
-                  </p>
                 </div>
                 <p className={cn('leading-relaxed', featured ? 'text-on-dark-muted' : 'text-muted-foreground')}>
                   {tier.text}
